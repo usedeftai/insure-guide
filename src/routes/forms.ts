@@ -32,12 +32,15 @@ async function readPdfFromFormData(body: Record<string, unknown>): Promise<Uint8
     throw new Error("Missing required field: pdf");
   }
 
-  if (pdf instanceof File) {
-    return new Uint8Array(await pdf.arrayBuffer());
-  }
-
-  if (pdf instanceof Blob) {
-    return new Uint8Array(await pdf.arrayBuffer());
+  // Duck-type File/Blob so Vercel's tsc (without reliable DOM narrowing) accepts this.
+  if (
+    typeof pdf === "object" &&
+    pdf !== null &&
+    "arrayBuffer" in pdf &&
+    typeof (pdf as { arrayBuffer: unknown }).arrayBuffer === "function"
+  ) {
+    const bytes = await (pdf as { arrayBuffer: () => Promise<ArrayBuffer> }).arrayBuffer();
+    return new Uint8Array(bytes);
   }
 
   throw new Error("Invalid pdf field: expected a file upload");

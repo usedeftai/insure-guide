@@ -1,0 +1,1379 @@
+{
+  "description": "Ported from fortune710/insure-guide data/pipeline/sources_manifest.py. Authoritative corpus source list for InsureGuide RAG ingestion.",
+  "chunk": {
+    "maxChars": 1000,
+    "overlapChars": 60
+  },
+  "embedding": {
+    "model": "embed-english-v3.0",
+    "dimensions": 1024,
+    "inputType": "search_document"
+  },
+  "sources": [
+    {
+      "id": "dc-alliance-changes-2026",
+      "url": "https://dhcf.dc.gov/page/health-care-alliance-program-changes-2026",
+      "title": "DC Healthcare Alliance program changes 2026",
+      "source_type": "gov_page",
+      "local_file": "dc/dc-alliance/alliance-changes-2026.md",
+      "program": [
+        "dc_alliance"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "dc-alliance-program-overview",
+      "url": "https://dhcf.dc.gov/service/health-care-alliance",
+      "title": "DC Healthcare Alliance \u2014 program overview and income table",
+      "source_type": "gov_page",
+      "local_file": "dc/dc-alliance/alliance-enrollment-process.md",
+      "program": [
+        "dc_alliance"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "dc-alliance-change-hub",
+      "url": "https://dhcf.dc.gov/Alliance-Program-Changes",
+      "title": "DC Healthcare Alliance \u2014 change hub (PDFs and FAQs)",
+      "source_type": "gov_page",
+      "local_file": "dc/dc-alliance/alliance-changes-2025.md",
+      "program": [
+        "dc_alliance"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "procedure",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "dc-alliance-legal-aid-rights",
+      "url": "https://www.legalaiddc.org/legal-info/know-your-rights-dc-healthcare-alliance",
+      "title": "Know your rights \u2014 DC Healthcare Alliance (Legal Aid DC)",
+      "source_type": "faq",
+      "local_file": "dc/dc-alliance/legal-aid-know-your-rights.md",
+      "program": [
+        "dc_alliance"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "procedure",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "healthy-dc-new-applicants",
+      "url": "https://dchealthlink.com/HealthyDCPlan-new-applicants",
+      "title": "Healthy DC Plan \u2014 new applicant enrollment",
+      "source_type": "gov_page",
+      "local_file": "dc/healthy-dc-plan/eligibility.md",
+      "program": [
+        "healthy_dc"
+      ],
+      "status_tags": [
+        "tps",
+        "lpr_under5",
+        "lpr_over5",
+        "asylee",
+        "refugee",
+        "visa_holder"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": true,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "healthy-dc-medicaid-enrollees",
+      "url": "https://dchealthlink.com/HealthyDCPlan-medicaid-enrollees",
+      "title": "Healthy DC Plan \u2014 transition guide for Medicaid enrollees",
+      "source_type": "gov_page",
+      "local_file": "dc/healthy-dc-plan/enrollment.md",
+      "program": [
+        "healthy_dc"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "procedure",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": true,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "healthy-dc-not-eligible-faq",
+      "url": "https://dchealthlink.com/faqs/are-there-health-insurance-options-residents-who-are-not-eligible-most-programs-due",
+      "title": "DC Health Link \u2014 options for residents not eligible for most programs",
+      "source_type": "faq",
+      "local_file": "dc/healthy-dc-plan/covered-services.md",
+      "program": [
+        "dc_alliance",
+        "healthy_dc"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "explainer",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": true,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "dc-medicaid-program-changes",
+      "url": "https://dhcf.dc.gov/medicaid-program-changes",
+      "title": "DC Medicaid program changes \u2014 income limit and Emergency Medicaid updates",
+      "source_type": "gov_page",
+      "local_file": "dc/medicaid/federal-eligibility.md",
+      "program": [
+        "medicaid"
+      ],
+      "status_tags": [
+        "lpr_under5",
+        "lpr_over5",
+        "asylee",
+        "refugee"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "dc-medicaid-overview",
+      "url": "https://www.healthinsurance.org/medicaid/dc/",
+      "title": "DC Medicaid and Alliance \u2014 plain-language overview",
+      "source_type": "article",
+      "local_file": "dc/medicaid/dc-medicaid-overview.md",
+      "program": [
+        "medicaid",
+        "dc_alliance"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "explainer",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "kff-trump-immigrant-health-tracker",
+      "url": "https://www.kff.org/immigrant-health/recent-trump-administration-policies-that-impact-health-coverage-and-care-for-immigrant-families/",
+      "title": "KFF \u2014 Trump administration policies affecting immigrant health coverage (tracker)",
+      "source_type": "article",
+      "local_file": "dc/marketplace/kff-federal-policy-tracker.md",
+      "program": [
+        "medicaid",
+        "marketplace",
+        "medicare"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "federal",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "kff-obba-impact-analysis",
+      "url": "https://www.kff.org/policy-watch/potential-impacts-of-2025-budget-reconciliation-on-health-coverage-for-immigrant-families/",
+      "title": "KFF \u2014 OBBA impacts on immigrant health coverage by status group",
+      "source_type": "article",
+      "local_file": "dc/marketplace/kff-obba-impact.md",
+      "program": [
+        "medicaid",
+        "marketplace",
+        "medicare"
+      ],
+      "status_tags": [
+        "tps",
+        "asylee",
+        "refugee",
+        "daca",
+        "lpr_under5"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "federal",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "nilc-federal-eligibility-overview",
+      "url": "https://www.nilc.org/resources/overview-immeligfedprograms/",
+      "title": "NILC \u2014 overview of immigrant eligibility for federal programs",
+      "source_type": "article",
+      "local_file": "dc/immigration-status/nilc-federal-eligibility-overview.md",
+      "program": [
+        "medicaid",
+        "marketplace",
+        "medicare",
+        "snap"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "federal",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "nilc-eligibility-table",
+      "url": "https://www.nilc.org/resources/table_ovrw_fedprogs/",
+      "title": "NILC \u2014 master eligibility table by status and federal program",
+      "source_type": "article",
+      "local_file": "dc/immigration-status/nilc-eligibility-table.md",
+      "program": [
+        "medicaid",
+        "chip",
+        "snap",
+        "tanf",
+        "marketplace"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "federal",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "kff-public-charge-chilling",
+      "url": "https://www.kff.org/medicaid/potential-chilling-effects-of-public-charge-and-other-immigration-policies-on-medicaid-and-chip-enrollment/",
+      "title": "KFF \u2014 public charge chilling effects on Medicaid and CHIP enrollment",
+      "source_type": "article",
+      "local_file": "dc/immigration-status/public-charge.md",
+      "program": [
+        "general"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "explainer",
+      "urgency": 3,
+      "jurisdiction": "federal",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "nilc-federal-notices-explainer",
+      "url": "https://www.nilc.org/articles/what-new-federal-notices-mean-for-immigrants-program-eligibility/",
+      "title": "NILC \u2014 what new federal notices mean for immigrant program eligibility",
+      "source_type": "article",
+      "local_file": "dc/immigration-status/nilc-federal-notices.md",
+      "program": [
+        "general"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "explainer",
+      "urgency": 2,
+      "jurisdiction": "federal",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "unity-healthcare",
+      "url": "https://www.unityhealthcare.org",
+      "title": "Unity Health Care \u2014 DC FQHC network (all 8 wards)",
+      "source_type": "org_page",
+      "local_file": "dc/explainers/fqhc-unity-health-care.md",
+      "program": [
+        "fqhc"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "contact",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "service_locations"
+    },
+    {
+      "id": "marys-center",
+      "url": "https://www.maryscenter.org",
+      "title": "Mary's Center \u2014 FQHC and Alliance enrollment help",
+      "source_type": "org_page",
+      "local_file": "dc/explainers/fqhc-marys-center.md",
+      "program": [
+        "fqhc",
+        "dc_alliance"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "contact",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "both"
+    },
+    {
+      "id": "la-clinica-del-pueblo",
+      "url": "https://www.leclinicdelpueblo.org",
+      "title": "La Cl\u00ednica del Pueblo \u2014 Spanish-primary FQHC in Columbia Heights",
+      "source_type": "org_page",
+      "local_file": "dc/explainers/fqhc-la-clinica-del-pueblo.md",
+      "program": [
+        "fqhc"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "contact",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "service_locations"
+    },
+    {
+      "id": "whitman-walker",
+      "url": "https://www.whitman-walker.org",
+      "title": "Whitman-Walker Health \u2014 multilingual FQHC, LGBTQ and HIV expertise",
+      "source_type": "org_page",
+      "local_file": "dc/explainers/fqhc-whitman-walker.md",
+      "program": [
+        "fqhc"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "contact",
+      "urgency": 1,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "service_locations"
+    },
+    {
+      "id": "community-of-hope",
+      "url": "https://www.communityofhopedc.org",
+      "title": "Community of Hope \u2014 FQHC for Wards 4, 5, 7, 8",
+      "source_type": "org_page",
+      "local_file": "dc/explainers/fqhc-community-of-hope.md",
+      "program": [
+        "fqhc"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "contact",
+      "urgency": 1,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "service_locations"
+    },
+    {
+      "id": "dcpca-fqhc-impact",
+      "url": "https://www.dcpca.org/health-center-impact",
+      "title": "DC Primary Care Association \u2014 FQHC network impact data",
+      "source_type": "org_page",
+      "local_file": "dc/explainers/fqhc-dcpca.md",
+      "program": [
+        "fqhc"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "explainer",
+      "urgency": 1,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "legal-aid-dc-immigration",
+      "url": "https://www.legalaiddc.org/practice-areas/immigration-law",
+      "title": "Legal Aid DC \u2014 immigration law and public benefits",
+      "source_type": "org_page",
+      "local_file": "dc/explainers/navigator-legal-aid-dc.md",
+      "program": [
+        "general"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "contact",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "both"
+    },
+    {
+      "id": "bread-for-the-city",
+      "url": "https://www.breadforthecity.org",
+      "title": "Bread for the City \u2014 legal aid, social services, medical care",
+      "source_type": "org_page",
+      "local_file": "dc/explainers/navigator-bread-for-the-city.md",
+      "program": [
+        "general"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "contact",
+      "urgency": 1,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "service_locations"
+    },
+    {
+      "id": "aapdc-benefits-toolkit",
+      "url": "https://www.aapdc.org/toolkit/public-benefits/",
+      "title": "AAPDC \u2014 DC public benefits toolkit for Asian American community",
+      "source_type": "faq",
+      "local_file": "dc/explainers/navigator-aapdc-toolkit.md",
+      "program": [
+        "dc_alliance",
+        "medicaid",
+        "general"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "procedure",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "dcfpi-alliance-cuts",
+      "url": "https://www.dcfpi.org/all/severe-cuts-to-dcs-health-care-alliance-harm-immigrant-residents/",
+      "title": "DCFPI \u2014 severe cuts to DC Healthcare Alliance harm immigrant residents",
+      "source_type": "article",
+      "local_file": "dc/dc-alliance/dcfpi-alliance-cuts.md",
+      "program": [
+        "dc_alliance"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "explainer",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "georgetown-beeck-benefits-tracker",
+      "url": "https://beeckcenter.georgetown.edu/making-sense-of-benefits-policy-in-2025-tracking-changes-to-immigrants-access-to-public-benefits/",
+      "title": "Georgetown Beeck Center \u2014 2025 federal policy changes affecting immigrant benefits",
+      "source_type": "article",
+      "local_file": "dc/marketplace/georgetown-beeck-policy-tracker.md",
+      "program": [
+        "general"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "explainer",
+      "urgency": 2,
+      "jurisdiction": "federal",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "kff-immigrant-health-topic",
+      "url": "https://www.kff.org/topic/immigrant-health/",
+      "title": "KFF \u2014 immigrant health topic landing page (discovery only)",
+      "source_type": "article",
+      "local_file": "dc/marketplace/kff-immigrant-health-directory.md",
+      "program": [
+        "general"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "explainer",
+      "urgency": 2,
+      "jurisdiction": "federal",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "dhcf-alliance-faq-pdf",
+      "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/page_content/attachments/Alliance%20Program%20Frequently%20Asked%20Questions%20(English).pdf",
+      "title": "DHCF \u2014 Alliance program FAQ (October 2025)",
+      "source_type": "pdf",
+      "local_file": "dc/dc-alliance/dhcf-alliance-faq.md",
+      "program": [
+        "dc_alliance"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "faq",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "dhcf-alliance-resource-doc-pdf",
+      "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/service_content/attachments/2025-09-09_Alliance_Changes_Resource_Document.pdf",
+      "title": "DHCF \u2014 Alliance changes resource document (September 2025)",
+      "source_type": "pdf",
+      "local_file": "dc/dc-alliance/dhcf-alliance-resource-doc.md",
+      "program": [
+        "dc_alliance"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "procedure",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "nilc-federal-eligibility-pdf",
+      "url": "https://www.nilc.org/wp-content/uploads/2024/05/overview-immeligfedprograms-2025-12-pdf.pdf",
+      "title": "NILC \u2014 overview of immigrant eligibility for federal programs (December 2025 PDF)",
+      "source_type": "pdf",
+      "local_file": "dc/immigration-status/nilc-federal-eligibility-full.md",
+      "program": [
+        "medicaid",
+        "marketplace",
+        "snap",
+        "chip"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "federal",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "nilc-benefits-guide-pdf",
+      "url": "https://media.nilc.org/wp-content/uploads/2025/11/Public-Benefits-Guide.pdf",
+      "title": "NILC \u2014 public benefits guide for practitioners (November 2025)",
+      "source_type": "pdf",
+      "local_file": "dc/immigration-status/nilc-benefits-guide.md",
+      "program": [
+        "medicaid",
+        "snap",
+        "chip",
+        "tanf",
+        "marketplace"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 2,
+      "jurisdiction": "federal",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "marys-center-alliance-faq-pdf",
+      "url": "https://www.maryscenter.org/wp-content/uploads/2025/06/DC-Alliance-FAQs-Sept-2025.pdf",
+      "title": "Mary's Center \u2014 DC Alliance patient FAQ (September 2025)",
+      "source_type": "pdf",
+      "local_file": "dc/dc-alliance/marys-center-alliance-faq.md",
+      "program": [
+        "dc_alliance"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "faq",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "dc"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "md-medicaid-income-limits",
+      "url": "https://health.maryland.gov/mmcp/eligibility/Pages/incomelimits.aspx",
+      "title": "Maryland Medicaid income and asset limits (all coverage groups)",
+      "source_type": "gov_page",
+      "local_file": "md/medicaid/income-limits.md",
+      "program": [
+        "medicaid",
+        "chip"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "md"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "md-medicaid-immigration-status",
+      "url": "https://health.maryland.gov/mmcp/eligibility/Pages/immigrationstatusreqirements.aspx",
+      "title": "Maryland Medicaid immigration status requirements \u2014 who qualifies, 5-year bar, emergency coverage",
+      "source_type": "gov_page",
+      "local_file": "md/medicaid/immigration-status.md",
+      "program": [
+        "medicaid",
+        "emergency_medicaid"
+      ],
+      "status_tags": [
+        "undocumented",
+        "tps",
+        "daca",
+        "lpr_under5",
+        "lpr_over5",
+        "asylee",
+        "refugee",
+        "visa_holder",
+        "parolee",
+        "cofa"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "md"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "md-medicaid-changes-2026-2027",
+      "url": "https://health.maryland.gov/mmcp/eligibility/Pages/changes.aspx",
+      "title": "Maryland Medicaid eligibility changes 2026\u20132027 \u2014 H.R.1 (One Big Beautiful Bill) impact on non-citizens and work requirements",
+      "source_type": "gov_page",
+      "local_file": "md/medicaid/changes-2026-2027.md",
+      "program": [
+        "medicaid"
+      ],
+      "status_tags": [
+        "all",
+        "undocumented",
+        "tps",
+        "daca",
+        "lpr_under5",
+        "lpr_over5"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "md"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "md-medicaid-hr1-participant-faq",
+      "url": "https://health.maryland.gov/mmcp/Documents/What-New-Federal-Budget-Law-Means-for-Your-Medicaid-Coverage%20_Participant-FAQ.pdf",
+      "title": "Maryland Medicaid \u2014 what the One Big Beautiful Bill (H.R.1) means for members (participant FAQ)",
+      "source_type": "pdf",
+      "local_file": "md/medicaid/hr1-participant-faq.md",
+      "program": [
+        "medicaid"
+      ],
+      "status_tags": [
+        "all",
+        "undocumented",
+        "tps",
+        "lpr_under5",
+        "lpr_over5"
+      ],
+      "content_type": "faq",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "md"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "md-medicaid-how-to-enroll",
+      "url": "https://www.marylandhealthconnection.gov/how-to-enroll/medicaid/",
+      "title": "How to enroll in Maryland Medicaid and MCHP \u2014 year-round enrollment, pregnancy coverage, managed care",
+      "source_type": "gov_page",
+      "local_file": "md/medicaid/how-to-enroll.md",
+      "program": [
+        "medicaid",
+        "chip"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "procedure",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "md"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "md-healthy-babies-pregnancy",
+      "url": "https://health.maryland.gov/mmcp/medicaid-mch-initiatives/Pages/healthybabies.aspx",
+      "title": "Maryland Healthy Babies Program \u2014 free Medicaid pregnancy and postpartum coverage for non-citizens regardless of immigration status",
+      "source_type": "gov_page",
+      "local_file": "md/medicaid/healthy-babies.md",
+      "program": [
+        "medicaid"
+      ],
+      "status_tags": [
+        "undocumented",
+        "tps",
+        "daca",
+        "lpr_under5",
+        "visa_holder",
+        "parolee"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "md"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "md-mchp-chip-children",
+      "url": "https://health.maryland.gov/mmcp/chp/pages/home.aspx",
+      "title": "Maryland Children's Health Program (MCHP) \u2014 CHIP for uninsured children under 19",
+      "source_type": "gov_page",
+      "local_file": "md/chip/mchp-home.md",
+      "program": [
+        "chip"
+      ],
+      "status_tags": [
+        "all",
+        "lpr_under5",
+        "lpr_over5",
+        "asylee",
+        "refugee"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "md"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "md-marketplace-changes-2026",
+      "url": "https://www.marylandhealthconnection.gov/whats-new/",
+      "title": "Maryland Health Connection \u2014 2026 marketplace changes affecting immigrant eligibility for financial help",
+      "source_type": "gov_page",
+      "local_file": "md/marketplace/changes-2026.md",
+      "program": [
+        "marketplace",
+        "medicaid"
+      ],
+      "status_tags": [
+        "all",
+        "undocumented",
+        "lpr_under5",
+        "tps",
+        "daca"
+      ],
+      "content_type": "explainer",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "md"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "md-marketplace-premium-assistance",
+      "url": "https://www.marylandhealthconnection.gov/maryland-premium-assistance/",
+      "title": "Maryland Premium Assistance \u2014 state subsidy for marketplace bronze/silver/gold/platinum plans up to 400% FPL (2026)",
+      "source_type": "gov_page",
+      "local_file": "md/marketplace/premium-assistance.md",
+      "program": [
+        "marketplace"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "md"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "md-health-connection-portal",
+      "url": "https://www.marylandhealthconnection.gov/",
+      "title": "Maryland Health Connection \u2014 main portal for Medicaid, MCHP, and marketplace enrollment",
+      "source_type": "gov_page",
+      "local_file": "md/general/health-connection-home.md",
+      "program": [
+        "medicaid",
+        "chip",
+        "marketplace"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "procedure",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "md"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "va-medicaid-adults-19-64",
+      "url": "https://coverva.dmas.virginia.gov/learn/coverage-for-adults/adults-19-64-years-old/",
+      "title": "Virginia Medicaid expansion for adults 19\u201364 \u2014 Cardinal Care, income limits, and 2027 work requirement changes",
+      "source_type": "gov_page",
+      "local_file": "va/medicaid/adults-19-64.md",
+      "program": [
+        "medicaid"
+      ],
+      "status_tags": [
+        "all",
+        "lpr_over5",
+        "asylee",
+        "refugee",
+        "cofa"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "va"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "va-medicaid-abd",
+      "url": "https://coverva.dmas.virginia.gov/learn/coverage-for-adults/medicaid-for-persons-who-are-aged-blind-or-disabled-abd/",
+      "title": "Virginia Medicaid for aged, blind, or disabled (ABD) \u2014 income and asset limits 2026, spenddown, Medicaid Works",
+      "source_type": "gov_page",
+      "local_file": "va/medicaid/abd.md",
+      "program": [
+        "medicaid",
+        "medicare"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "va"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "va-medicaid-work-requirements-2027",
+      "url": "https://www.dmas.virginia.gov/news-updates/new-federal-requirements/",
+      "title": "Virginia Medicaid \u2014 new federal work and community engagement requirements starting January 2027 (expansion adults only)",
+      "source_type": "gov_page",
+      "local_file": "va/medicaid/work-requirements-2027.md",
+      "program": [
+        "medicaid"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "va"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "va-medicaid-apply",
+      "url": "https://www.dmas.virginia.gov/for-applicants/applying-for-medicaid/",
+      "title": "How to apply for Virginia Medicaid and FAMIS \u2014 CommonHelp, CoverVA call center, and local DSS",
+      "source_type": "gov_page",
+      "local_file": "va/medicaid/apply.md",
+      "program": [
+        "medicaid",
+        "chip"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "procedure",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "va"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "va-medicaid-faq-general",
+      "url": "https://www.dmas.virginia.gov/for-applicants/commonly-asked-questions/",
+      "title": "Virginia Medicaid commonly asked questions \u2014 emergency coverage, criminal records, out-of-state moves",
+      "source_type": "gov_page",
+      "local_file": "va/medicaid/faq-general.md",
+      "program": [
+        "medicaid",
+        "emergency_medicaid"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "faq",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "va"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "va-famis-chip-children",
+      "url": "https://coverva.dmas.virginia.gov/learn/coverage-for-children/medicaid-for-children-and-famis/",
+      "title": "Virginia FAMIS (CHIP) and Medicaid for children \u2014 income limits 2026, 12-month continuous coverage, citizenship rules",
+      "source_type": "gov_page",
+      "local_file": "va/chip/famis-children.md",
+      "program": [
+        "medicaid",
+        "chip"
+      ],
+      "status_tags": [
+        "all",
+        "lpr_under5",
+        "lpr_over5",
+        "asylee",
+        "refugee"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "va"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "va-medicaid-pregnant-individuals",
+      "url": "https://coverva.dmas.virginia.gov/learn/coverage-for-pregnant-individuals/",
+      "title": "Virginia Medicaid and FAMIS MOMS for pregnant individuals \u2014 income limits, 12-month postpartum, FAMIS Prenatal for non-citizens",
+      "source_type": "gov_page",
+      "local_file": "va/medicaid/pregnant-individuals.md",
+      "program": [
+        "medicaid",
+        "chip"
+      ],
+      "status_tags": [
+        "all",
+        "undocumented",
+        "tps",
+        "daca",
+        "lpr_under5",
+        "lpr_over5",
+        "asylee",
+        "refugee",
+        "visa_holder",
+        "parolee"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "va"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "va-medicaid-noncitizens-coverva",
+      "url": "https://coverva.dmas.virginia.gov/learn/health-coverage-for-noncitizens/",
+      "title": "Virginia health coverage for noncitizens \u2014 Medicaid eligibility by immigration status, emergency services, marketplace pathway",
+      "source_type": "gov_page",
+      "local_file": "va/medicaid/noncitizens-coverva.md",
+      "program": [
+        "medicaid",
+        "emergency_medicaid",
+        "marketplace"
+      ],
+      "status_tags": [
+        "undocumented",
+        "tps",
+        "daca",
+        "lpr_under5",
+        "lpr_over5",
+        "asylee",
+        "refugee",
+        "visa_holder",
+        "parolee",
+        "cofa"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "va"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "va-emergency-medicaid-noncitizens-dmas",
+      "url": "https://www.dmas.virginia.gov/for-applicants/information-for-noncitizens/",
+      "title": "Virginia emergency Medicaid for noncitizens \u2014 October 2026 eligibility changes under H.R.1, applies only to adults",
+      "source_type": "gov_page",
+      "local_file": "va/emergency-medicaid/noncitizens-dmas.md",
+      "program": [
+        "emergency_medicaid"
+      ],
+      "status_tags": [
+        "undocumented",
+        "tps",
+        "daca",
+        "lpr_under5",
+        "visa_holder",
+        "parolee"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 3,
+      "jurisdiction": "state",
+      "state": [
+        "va"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "va-medicaid-faq-noncitizens",
+      "url": "https://coverva.dmas.virginia.gov/media/1518/faq_noncitizens.pdf",
+      "title": "Virginia Medicaid FAQ for noncitizens \u2014 full-benefit vs emergency-only, children and pregnant women exceptions",
+      "source_type": "gov_pdf",
+      "local_file": "va/medicaid/faq-noncitizens.md",
+      "program": [
+        "medicaid",
+        "emergency_medicaid",
+        "chip"
+      ],
+      "status_tags": [
+        "undocumented",
+        "tps",
+        "lpr_under5",
+        "lpr_over5",
+        "asylee",
+        "refugee",
+        "visa_holder",
+        "parolee"
+      ],
+      "content_type": "faq",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "va"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "va-marketplace-vim",
+      "url": "https://coverva.dmas.virginia.gov/marketplace/virginias-insurance-marketplace/",
+      "title": "Virginia's Insurance Marketplace (VIM) \u2014 open enrollment, special enrollment periods, and financial help",
+      "source_type": "gov_page",
+      "local_file": "va/marketplace/vim-overview.md",
+      "program": [
+        "marketplace"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "explainer",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "va"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "va-plan-first-family-planning",
+      "url": "https://coverva.dmas.virginia.gov/learn/coverage-for-adults/plan-first/",
+      "title": "Virginia Plan First \u2014 free limited-benefit Medicaid family planning for adults who don't qualify for full Medicaid",
+      "source_type": "gov_page",
+      "local_file": "va/medicaid/plan-first.md",
+      "program": [
+        "medicaid"
+      ],
+      "status_tags": [
+        "all",
+        "lpr_over5",
+        "asylee",
+        "refugee"
+      ],
+      "content_type": "eligibility_rule",
+      "urgency": 2,
+      "jurisdiction": "state",
+      "state": [
+        "va"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "va-coverva-find-help",
+      "url": "https://coverva.dmas.virginia.gov/apply/find-help-in-your-area/",
+      "title": "Virginia \u2014 find local Medicaid/FAMIS enrollment help, community health centers, and free clinics by ZIP code",
+      "source_type": "gov_page",
+      "local_file": "va/general/find-help.md",
+      "program": [
+        "medicaid",
+        "chip",
+        "fqhc",
+        "general"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "contact",
+      "urgency": 1,
+      "jurisdiction": "state",
+      "state": [
+        "va"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "federal-immigrant-medicaid-marketplace-changes",
+      "url": "https://www.commonwealthfund.org/publications/explainer/2025/oct/what-recent-policy-changes-mean-immigrant-health-coverage",
+      "title": "What H.R.1 and recent federal rules mean for immigrant health coverage \u2014 Medicaid, CHIP, marketplace, and DACA (national explainer)",
+      "source_type": "policy_org",
+      "local_file": "federal/immigrant-coverage-changes-2025.md",
+      "program": [
+        "medicaid",
+        "emergency_medicaid",
+        "chip",
+        "marketplace"
+      ],
+      "status_tags": [
+        "undocumented",
+        "tps",
+        "daca",
+        "lpr_under5",
+        "lpr_over5",
+        "asylee",
+        "refugee",
+        "visa_holder",
+        "parolee",
+        "cofa"
+      ],
+      "content_type": "explainer",
+      "urgency": 3,
+      "jurisdiction": "federal",
+      "state": [
+        "all"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "federal-kff-immigrant-medicaid-citizenship-verification",
+      "url": "https://www.kff.org/medicaid/how-states-verify-citizenship-and-immigration-status-in-medicaid/",
+      "title": "KFF \u2014 how states verify citizenship and immigration status in Medicaid; H.R.1 restrictions starting Oct 2026",
+      "source_type": "policy_org",
+      "local_file": "federal/kff-immigrant-medicaid-verification.md",
+      "program": [
+        "medicaid",
+        "chip"
+      ],
+      "status_tags": [
+        "undocumented",
+        "tps",
+        "daca",
+        "lpr_under5",
+        "lpr_over5",
+        "asylee",
+        "refugee",
+        "visa_holder",
+        "parolee",
+        "cofa"
+      ],
+      "content_type": "explainer",
+      "urgency": 3,
+      "jurisdiction": "federal",
+      "state": [
+        "all"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    },
+    {
+      "id": "federal-hrsa-find-health-center",
+      "url": "https://findahealthcenter.hrsa.gov/",
+      "title": "HRSA Find a Health Center \u2014 federally qualified health centers (FQHCs) serving uninsured patients on sliding-fee scale nationwide",
+      "source_type": "gov_page",
+      "local_file": "federal/hrsa-find-health-center.md",
+      "program": [
+        "fqhc"
+      ],
+      "status_tags": [
+        "all"
+      ],
+      "content_type": "contact",
+      "urgency": 1,
+      "jurisdiction": "federal",
+      "state": [
+        "all"
+      ],
+      "requires_js": false,
+      "seed_target": "corpus_chunks"
+    }
+  ]
+}

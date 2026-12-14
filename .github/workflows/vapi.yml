@@ -15,7 +15,9 @@ jobs:
     env:
       VAPI_ORG_SLUG: ${{ vars.VAPI_ORG_SLUG || 'insure-guide' }}
       VAPI_PUBLIC_BASE_URL: ${{ vars.VAPI_PUBLIC_BASE_URL || 'https://example.invalid' }}
-      VAPI_SERVER_CREDENTIAL_ID: ${{ vars.VAPI_SERVER_CREDENTIAL_ID }}
+      # Offline schema validation only needs a syntactically valid UUID; real
+      # credential IDs are required for remote-plan/apply environments.
+      VAPI_SERVER_CREDENTIAL_ID: ${{ vars.VAPI_SERVER_CREDENTIAL_ID || '22222222-2222-4222-8222-222222222222' }}
       VAPI_ASSISTANT_ID: ${{ vars.VAPI_ASSISTANT_ID }}
     steps:
       - uses: actions/checkout@v4

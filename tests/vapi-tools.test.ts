@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { beforeAll, describe, expect, test } from "bun:test";
 import { agentTools, AGENT_TOOL_NAMES } from "../src/lib/tools";
 import {
   createVapiAssistantResource,
@@ -9,6 +9,17 @@ import { createVapiToolResource } from "../src/lib/vapi/gitops-resources";
 import {
   searchForms,
 } from "../src/lib/tools/form-search";
+
+beforeAll(() => {
+  // CI may set these to empty strings via unset GitHub vars; treat blank as unset.
+  if (!process.env.VAPI_PUBLIC_BASE_URL?.trim()) {
+    process.env.VAPI_PUBLIC_BASE_URL = "https://voice.example.com";
+  }
+  if (!process.env.VAPI_SERVER_CREDENTIAL_ID?.trim()) {
+    process.env.VAPI_SERVER_CREDENTIAL_ID =
+      "22222222-2222-4222-8222-222222222222";
+  }
+});
 
 describe("Vapi tool registry", () => {
   test("exports exactly the four approved tools", () => {
