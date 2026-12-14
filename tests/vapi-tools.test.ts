@@ -1,4 +1,4 @@
-import { describe, expect, test } from "bun:test";
+import { beforeAll, describe, expect, test } from "bun:test";
 import { agentTools, AGENT_TOOL_NAMES } from "../src/lib/tools";
 import {
   createVapiAssistantResource,
@@ -9,6 +9,12 @@ import { createVapiToolResource } from "../src/lib/vapi/gitops-resources";
 import {
   searchForms,
 } from "../src/lib/tools/form-search";
+
+beforeAll(() => {
+  process.env.VAPI_PUBLIC_BASE_URL ??= "https://voice.example.com";
+  process.env.VAPI_SERVER_CREDENTIAL_ID ??=
+    "22222222-2222-4222-8222-222222222222";
+});
 
 describe("Vapi tool registry", () => {
   test("exports exactly the four approved tools", () => {

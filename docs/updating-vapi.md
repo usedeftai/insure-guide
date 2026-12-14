@@ -141,8 +141,8 @@ version cannot yet process.
 
 ## Adding or removing a tool
 
-The current contract intentionally exposes exactly `ragLookup`, `fillField`,
-and `searchForm`. Changing that list is an API change.
+The current contract intentionally exposes exactly `ragLookup`, `searchForm`,
+`getFormFields`, and `fillField`. Changing that list is an API change.
 
 To add a tool deliberately:
 

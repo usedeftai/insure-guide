@@ -7,6 +7,7 @@ Documentation for the InsureGuide Hono backend.
 | Document | Description |
 |----------|-------------|
 | [Form field extraction](./form-field-extraction.md) | PDF ingest, extraction, annotation, submissions, and rendering |
+| [Knowledge-base ingestion](./knowledge-base-ingestion.md) | Corpus sources, chunk/embed/upsert pipeline for `ragLookup` |
 | [Vapi agent setup](./voice-agent.md) | Code-managed assistant, tools, webhooks, Vapi-provided number, deployment, drift, and rollback |
 | [Updating Vapi from code](./updating-vapi.md) | Safely deploy prompt, tool, and assistant-setting changes without using the dashboard |
 
@@ -15,6 +16,7 @@ Documentation for the InsureGuide Hono backend.
 | Path | Role |
 |------|------|
 | `src/lib/tools/` | Exact Vapi-neutral registry: `ragLookup`, `searchForm`, `getFormFields`, `fillField` |
+| `src/lib/rag/` | Embedding, retrieval, context formatting, and knowledge-base ingestion |
 | `src/lib/vapi/` | Prompt, assistant resources, schema generation, and runtime bindings |
 | `src/lib/forms/` | PDF ingest, extraction, annotation, rendering, and generic submissions |
 | `src/routes/vapi-webhook.ts` | Authenticated Vapi assistant, tool-call, and call-report events |

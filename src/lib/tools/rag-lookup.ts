@@ -28,6 +28,9 @@ export async function executeRagLookup(input: RagLookupInput) {
       program: chunk.program,
       content_type: chunk.content_type,
       similarity: chunk.similarity,
+      // Additive citation fields (backward compatible for existing callers).
+      source_url: chunk.source_url,
+      source_title: chunk.source_title,
     })),
   };
 }

@@ -8,6 +8,8 @@
     "dev:vercel": "vc dev",
     "typecheck": "tsc --noEmit",
     "test": "bun test ./tests/*.test.ts",
+    "ingest": "bun scripts/ingest.ts",
+    "ingest:dry-run": "bun scripts/ingest.ts --dry-run",
     "tunnel": "hookdeck listen 3001 vapi",
     "vapi:pull": "bun scripts/vapi/run-gitops.ts pull",
     "vapi:show": "bun scripts/vapi/show.ts",
@@ -26,11 +28,11 @@
     "vapi:rollback": "bun scripts/vapi/run-gitops.ts rollback"
   },
   "dependencies": {
-    "hono": "^4.8.9",
     "@ai-sdk/anthropic": "^3.0.85",
     "@ai-sdk/google": "^3.0.83",
     "@supabase/supabase-js": "^2.103.0",
     "ai": "^6.0.208",
+    "hono": "^4.8.9",
     "pdf-lib": "^1.17.1",
     "winston": "^3.19.0",
     "zod": "^4.3.6"

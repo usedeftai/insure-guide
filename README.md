@@ -45,6 +45,17 @@ bun run test
 bun run vapi:validate
 ```
 
+## Knowledge-base ingestion
+
+Populate `corpus_sources` / `corpus_chunks` for `ragLookup`:
+
+```bash
+bun run ingest:dry-run   # no credentials; load local Markdown and print the plan
+bun run ingest           # Cohere document embeddings + Supabase upsert
+```
+
+See [knowledge-base ingestion](./docs/knowledge-base-ingestion.md).
+
 See [Vapi agent setup](./docs/voice-agent.md) for initial configuration and
 [updating Vapi from code](./docs/updating-vapi.md) for the normal prompt/tool
 deployment workflow. See [backend documentation](./docs/README.md) for the
